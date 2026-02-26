@@ -1,0 +1,12 @@
+# Knowledge Base for RAG Demo
+
+The capital of France is Paris.
+The largest planet in our solar system is Jupiter.
+The Great Wall of China is one of the Seven Wonders of the World.
+The speed of light is approximately 299,792,458 meters per second.
+The director of the 2010 film "Inception" is Christopher Nolan.
+Python was created by Guido van Rossum and first released in 1991.
+The chemical symbol for water is H2O.
+Mount Everest is the highest mountain in the world above sea level.
+The Eiffel Tower was completed in 1889.
+The human body has 206 bones.

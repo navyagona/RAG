@@ -1,0 +1,10 @@
+.env
+node_modules/
+dist/
+__pycache__/
+*.pyc
+data/
+pdf_knowledge.txt
+frontend/node_modules/
+frontend/dist/
+.DS_Store
